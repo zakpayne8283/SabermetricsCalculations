@@ -1,3 +1,6 @@
+# My Ignores
+/data/
+
 # History files
 .Rhistory
 .Rapp.history
